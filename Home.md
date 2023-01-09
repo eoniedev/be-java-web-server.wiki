@@ -16,6 +16,7 @@ byte단위로 읽는 스트림이기때문에 InputStreamReader, OutputStreamRea
 
 - BufferedReader in = new BufferedReader(new InputStreamReader(clientSocket.getInputStream())); 
 - BufferedWriter out = new BufferedWriter(new OutputStreamWriter(clientSocket.getOutputStream()));
+
 다음과 같이 활용가능함
 
 ### Closeable
