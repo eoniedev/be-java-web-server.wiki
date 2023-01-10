@@ -2,6 +2,7 @@ Welcome to the be-java-web-server wiki!
 ## Socket 통신
 ### Socket
 특정 ip, 포트번호와 결합하는 링크 끝 단
+
 서버, 클라이언트 소켓이 각각 있음
 
 1. 서버 소켓 생성 후 포트 바인딩
