@@ -36,6 +36,7 @@ public abstract class AbstractClass {
 
 ### isEqualTo
 기대값과 일치하는지 확인
+하지만 객체를 비교하는 경우 참조주소값을 비교
 
 ***
 
